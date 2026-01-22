@@ -1,0 +1,4 @@
+flask
+python-dateutil
+requests
+beautifulsoup4
